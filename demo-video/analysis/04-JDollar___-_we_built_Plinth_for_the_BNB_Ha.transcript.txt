@@ -1,0 +1,55 @@
+[   0.14 ->    7.14] In 2022, Nvidia fell 54%, $1,000 became 457.
+[   7.14 ->   11.14] What if you could have kept all of it and still had the upside?
+[  11.14 ->   17.14] This is Plinth, savings on tokenized US stocks with a floor under them on B&B chain.
+[  17.14 ->   19.14] Let's set one up.
+[  19.14 ->   24.14] I put in $1,000, choose Nvidia and ask for all of it back in 12 months.
+[  24.14 ->   29.65] Plinth splits the money. $184 goes into Nvidia.
+[  29.65 ->   34.65] The rest is lent out to earn interest, which is what grows back toward the floor of $1,000.
+[  34.65 ->   39.65] And if I change my mind right now, I would get $999 back.
+[  39.65 ->   42.65] That is a live quote from the pool the vault trades on.
+[  42.65 ->   44.65] Now the part that matters.
+[  44.65 ->   48.65] These are Nvidia's real years, run through the vault's rules.
+[  48.65 ->   52.65] In its worst year, holding the stock left you $457.
+[  52.65 ->   54.65] Plinth gave back the full $1,000.
+[  54.65 ->   58.65] In its best year, holding made $3,900.
+[  58.65 ->   61.65] Plinth still made $2,400.
+[  61.65 ->   69.65] If I accept 95% back, the floor drops to $950 and more of the money works in Nvidia.
+[  69.65 ->   73.65] At $90%, $736 rides Nvidia.
+[  73.65 ->   75.65] In the worst year, I keep $900.
+[  75.65 ->   80.65] In the best year, I get $3,600, close to holding the stock itself.
+[  80.65 ->   83.65] You choose the trade between safety and upside.
+[  83.65 ->   87.65] Under the hood, each saver gets their own vault contract.
+[  87.65 ->   91.65] Most of the money is lent on Venus or Avae, behind a health check.
+[  91.65 ->   93.65] The rest buys the tokenized stock.
+[  93.65 ->   98.65] And an agent rebalances between the two, day and night.
+[  98.65 ->  101.65] You can also do all of this by talking to your Binance Agentic wallet.
+[ 101.65 ->  105.65] The Plinth skill turns plain words into exact contract calls.
+[ 105.65 ->  108.65] Here I ask how my vault is doing.
+[ 108.65 ->  113.65] The planner reads the vault on chain and answers in plain words.
+[ 113.65 ->  115.65] Then I ask to withdraw 5%.
+[ 115.65 ->  120.65] The planner returns one contract call with what it does.
+[ 120.65 ->  123.65] Before anything runs, the agentic wallet simulates it.
+[ 123.65 ->  125.65] The simulation passes.
+[ 125.65 ->  129.65] It shows exactly how much USDT comes back to me, and it flags no risks.
+[ 129.65 ->  132.65] Only when I confirm does it execute.
+[ 132.65 ->  134.65] And here is the same withdrawal.
+[ 134.65 ->  136.65] Run through the skill earlier today.
+[ 136.65 ->  140.65] Executed on my real vault on BNB chain.
+[ 140.65 ->  143.65] The vault page shows everything live from the chain.
+[ 143.65 ->  149.65] What it is worth, the floor it defends, and how far in video would have to fall at once to touch it.
+[ 149.65 ->  154.65] The agent runs on BNB Agent Studio with its own identity on chain.
+[ 154.65 ->  159.65] It checks every vault every minute and reports its own gaps.
+[ 159.65 ->  162.65] Before big news, it cuts risk by itself.
+[ 162.65 ->  167.65] Here, before the US Jobs report, it lowered the multiplier from 5.7 to 4.2.
+[ 167.65 ->  170.65] After the report, it put it back.
+[ 171.65 ->  177.65] We also replayed the real contracts through Nvidia's worst earnings drop on a copy of BNB chain
+[ 177.65 ->  180.65] next to a bank desk running the same method once a day.
+[ 180.65 ->  186.65] Plint stayed further above its floor, mostly because the agent cut risk before the report.
+[ 186.65 ->  188.65] Three Binance tools do real work here.
+[ 188.65 ->  194.65] The web3api for livestock prices and a test run of every agent transaction.
+[ 194.65 ->  197.65] The agentic wallet, so you can open a vault and plane words.
+[ 197.65 ->  200.65] An agent studio for the agent.
+[ 200.65 ->  202.65] Plint, protect your money.
+[ 202.65 ->  203.65] Keep the upside.
+[ 203.65 ->  206.65] A floor defended by code, not guaranteed.
+[ 206.65 ->  209.65] Try it at PlintSavings.versal.app.

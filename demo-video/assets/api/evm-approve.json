@@ -1,0 +1,39 @@
+{
+  "id": "3300f20c-2de3-4256-b3f4-7aa24d873253",
+  "source": "evm",
+  "network": "sepolia",
+  "plainLine": "Let 0x1f4b…C2e8 move any amount of your USDT",
+  "facts": [
+    {
+      "label": "VALUE",
+      "value": "any USDT",
+      "flagged": true
+    },
+    {
+      "label": "TO",
+      "value": "0x7a3c1234567890abcdef1234567890abcdef9f2c"
+    },
+    {
+      "label": "DANGER",
+      "value": "unlimited allowance",
+      "flagged": true
+    }
+  ],
+  "risk": {
+    "level": "danger",
+    "flags": [
+      {
+        "level": "danger",
+        "fact": "unlimited allowance"
+      }
+    ]
+  },
+  "raw": {
+    "kind": "evm-approve",
+    "digest": "0xec8898b5eee526c394cd24d2d84072e97f10633bde5dbe06133f59e22478ee6c",
+    "byteLength": 68
+  },
+  "status": "pending",
+  "createdAt": 1795887041382,
+  "autoDenyAt": 1795887071382
+}

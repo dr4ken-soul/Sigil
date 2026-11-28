@@ -1,0 +1,5 @@
+Source: Chronos.mp3
+Opening: 0 to 97.0 seconds
+Ending: 120.18587799999999 to 129.253878 seconds
+Crossfade: 1 second
+Final duration target: 105.068 seconds

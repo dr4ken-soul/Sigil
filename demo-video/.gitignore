@@ -1,0 +1,13 @@
+frames/
+out/preview/
+out/review/
+out/preview-sheet.jpg
+out/review-sheet-*.jpg
+out/final-mix.wav
+analysis/frames/
+analysis/audio/
+assets/cache/
+.venv/
+voice/*.onnx
+voice/test*.wav
+analysis/*.sheet-*.jpg

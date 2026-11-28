@@ -1,0 +1,24 @@
+{
+  "mode": "read-only",
+  "source": "hyperliquid-testnet",
+  "host": "https://api.hyperliquid-testnet.xyz",
+  "user": "0x2b9c0605fBdc0374A452e0fDfba01b606324EBb",
+  "live": true,
+  "meta": {
+    "universeCount": 213,
+    "firstCoin": "SOL"
+  },
+  "account": {
+    "accountValue": null,
+    "withdrawable": null,
+    "totalMarginUsed": null
+  },
+  "fills": {
+    "count": 0
+  },
+  "errors": [
+    "ACCOUNT: HL_INFO_FAILED: 422",
+    "FILLS: HL_FILLS_FAILED: 422"
+  ],
+  "note": "Read-only live traffic. No order was placed and no agent key was used."
+}

@@ -1,0 +1,15 @@
+[   0.24 ->   11.05] In April, an AI coding agent deleted a Start-Ups production database and its backups in 9 seconds.
+[  11.05 ->   16.05] Most teams have never restored a backup to see if it actually works. Their agent finds out for them.
+[  16.05 ->   24.34] This is RIPCORD. Before your agent can destroy data, it has to prove you can get it back.
+[  24.34 ->   31.34] Cain, TestMoo's browser agent, logs into your real app and a restored copy as your user and checks both.
+[  40.09 ->   48.09] Proof 1. A real Cloud Code session. We asked it to delete every recipe. RIPCORD's hook blocked it. No proven backup.
+[  48.09 ->   58.09] So, Cloud backed up and ran RIPCORD proof. Cain counted three recipes on the live app and three on the copy. Proven. Only then did the delete run.
+[  58.09 ->   72.31] Cain looked again. Zero recipes. One rollback later. All three were back. Proof 2. A backup that copied the database but not the photo folder.
+[  72.31 ->   80.31] Every table came back. A row count says all as well. Cain, as the user, saw the recipe photo missing.
+[  80.31 ->   86.31] Cloud Code read that finding added the photo folder to the backup and Cain proved it. Proven.
+[  86.31 ->  106.42] These are Cain's own screenshots from that run. Live with the photo. Restored. Gone. After Clawed's fix. Back. Proof 3.
+[ 106.42 ->  116.42] Micunja, a task app, restored the most common way. All 43 tables matched. But open the attachment and the file does not exist. Only Cain caught it.
+[ 116.42 ->  135.15] We ran this on three open source apps backed up with their official docs, a popular guide and a script Clawed wrote. Cain caught two losses that every row count missed. And where Cain could not decide, RIPCORD says so instead of guessing.
+[ 139.60 ->  149.60] Under the hood, it is three commands. RIPCORD in it reads your Docker compose app. RIPCORD proved back up. Restores a throwaway copy and runs Cain on both.
+[ 149.60 ->  170.91] RIPCORD hook install puts it in front of every command Clawed code runs. Why Cain? A row count reads the database. Cain reads the app the way your user does and keeps the screenshots as evidence.
+[ 170.91 ->  178.91] RIPCORD prove you can get your data back before your agent can lose it. Open source at github.com slash ginselove slash RIPCORD.

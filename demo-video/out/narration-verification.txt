@@ -1,0 +1,29 @@
+[  0.00 ->   4.92] A wallet can show you a hash and still hide the consequence, so Jill makes the consequent
+[  4.92 ->   6.92] readable before you sign.
+[  6.92 ->   9.68] It runs on even G2 smart glasses.
+[  9.68 ->  13.88] One request appears as one playing English sentence, with the rest verdict you can read
+[ 13.88 ->  14.88] at a glance.
+[ 14.88 ->  20.68] A backend decodes the call, simulates its effect and scores explicit facts, fixed templates
+[ 20.68 ->  25.48] build the sentence, so the same request always produces the same words.
+[ 25.48 ->  27.60] No model writes the verdict.
+[ 27.60 ->  32.48] An unlimited approval is the classic example, so Jill names the spender.
+[ 32.48 ->  35.76] Flags the unlimited allowance and marks it dangerous.
+[ 35.76 ->  41.28] A ring hold denies it, and the stamp records the decision, the route and the time.
+[ 41.28 ->  47.20] The same loop works from telegram, forward a request to the bar, aside on the glasses,
+[ 47.20 ->  50.04] and the verdict returns to the originating chat.
+[ 50.04 ->  52.00] The buttons reflect the decision.
+[ 52.00 ->  53.68] They do not approve anything.
+[ 53.68 ->  57.84] EVM requests use F call and, where the RPC supports it.
+[ 57.84 ->  59.60] A balanced dip trace.
+[ 59.60 ->  62.88] Some transfers include test it state and fee previews.
+[ 62.88 ->  67.80] Iplic would read saliva too, or the placement is blocked by an upstream testant deposit
+[ 67.80 ->  70.76] bug, so this demo does not claim it.
+[ 70.76 ->  75.80] You can say approve, deny details, explain or next.
+[ 75.80 ->  79.84] Speech is transcribed, then matched against a fixed intent list.
+[ 79.84 ->  85.28] If the link drops, Jill blocks the verdict instead of pretending it recorded one.
+[ 85.28 ->  89.40] Every decision lands in the companion ledger with its facts and route.
+[ 89.40 ->  94.00] Settings control the timeout, thresholds and trusted recipients.
+[ 94.00 ->  95.76] One rule stays fixed.
+[ 95.76 ->  98.04] Jill never ought to approve.
+[ 98.04 -> 103.00] Test it only, no custody, no financial advice and no main it.
+[103.00 -> 104.88] Sit Jill, read before you sign.

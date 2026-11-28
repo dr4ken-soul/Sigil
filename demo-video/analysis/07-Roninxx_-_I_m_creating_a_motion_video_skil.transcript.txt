@@ -1,0 +1,11 @@
+[   0.00 ->    6.40] This year, the code we trust started turning on us.
+[   6.40 ->   15.96] It always starts with one package, one install, one update, and it spreads everywhere.
+[  15.96 ->   18.64] The question was never if.
+[  18.64 ->   21.88] It's how far it goes.
+[  21.88 ->   29.68] Blast radius traces every path, from the package to the service to the people on call
+[  29.68 ->   32.28] and when the next one hits.
+[  32.28 ->   40.74] You won't hear about it from the blast radius watches every new advisory, and the moment
+[  40.74 ->   50.32] one touches your stack, it tells you what happened, what's the fix first, how to check
+[  50.32 ->   51.32] the fix.
+[  51.32 ->   58.30] So while everyone else is calling it hard, they're already fixing it.
+[  58.30 ->   59.46] Know how far it goes.

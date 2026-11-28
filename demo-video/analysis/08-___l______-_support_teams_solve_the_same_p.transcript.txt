@@ -1,0 +1,40 @@
+[   0.46 ->    3.80] Support teams solve the same problems again and again.
+[   3.80 ->    7.16] A customer finds a fix, the ticket closes,
+[   7.16 ->    9.60] and the next customer starts from zero.
+[   9.60 ->   11.66] What if support could remember?
+[  11.66 ->   16.14] This is Maros,
+[  16.14 ->   20.28] a support platform where confirmed resolutions can become shared memory,
+[  20.28 ->   23.62] while every customer's private context stays separate.
+[  23.62 ->   31.29] Alice's CSV import fails with HTTP 422.
+[  31.29 ->   34.37] Maros knows the file type and size are allowed,
+[  34.47 ->   36.87] so it asks for the actual error.
+[  36.87 ->   37.85] The culprit,
+[  37.85 ->   40.35] Semi-Colons instead of commas.
+[  40.35 ->   42.71] Alice re-exports the file.
+[  42.71 ->   44.71] It works.
+[  44.71 ->   47.87] Now Maros proposes a fixed card,
+[  47.87 ->   51.87] the symptom, the cause, and the verified resolution.
+[  51.87 ->   54.07] Nothing is published automatically.
+[  54.07 ->   56.07] A staff member reviews the fix
+[  56.07 ->   62.76] and decides what the team should remember.
+[  62.76 ->   66.36] The approved fix is stored in shared memory on Walrus.
+[  66.36 ->   68.36] Here is the actual memory entry.
+[  68.46 ->   78.90] It's blob reference and an auditable revision history.
+[  78.90 ->   82.86] Later, Bob runs into HTTP 422.
+[  82.86 ->   85.10] He asks whether it's happened before,
+[  85.10 ->   87.94] without mentioning Semi-Colons or commas.
+[  87.94 ->   90.00] Maros recalls the approved fix
+[  90.00 ->   92.40] and explains exactly what worked.
+[  92.40 ->   94.44] The answer shows its sources,
+[  94.44 ->  100.89] shared support memory, and product knowledge.
+[ 100.89 ->  103.05] Now take the memory away.
+[ 103.05 ->  106.43] The same question produces generic troubleshooting.
+[ 106.43 ->  109.53] With memory, Maros knows the proven fix.
+[ 109.53 ->  112.37] Without it, the model has no historical resolution
+[ 112.37 ->  113.65] to draw from.
+[ 113.65 ->  120.91] That's the difference.
+[ 120.91 ->  122.53] Bob gets the answer.
+[ 122.53 ->  125.05] Alice's private details stay private.
+[ 125.05 ->  127.65] One solution becomes useful to everyone.
+[ 127.65 ->  130.17] Maros, solve it once.
+[ 130.17 ->  131.81] Remember it for everyone.

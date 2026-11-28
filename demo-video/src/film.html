@@ -1,0 +1,231 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  @font-face{font-family:Space;src:url('../assets/fonts/space-grotesk-latin.woff2') format('woff2');font-weight:400 700}
+  @font-face{font-family:Plex;src:url('../assets/fonts/ibm-plex-mono-400.woff2') format('woff2');font-weight:400}
+  @font-face{font-family:Plex;src:url('../assets/fonts/ibm-plex-mono-600.woff2') format('woff2');font-weight:600}
+  :root{--bg:#0a0d0b;--panel:#151b17;--lift:#1b231e;--text:#e9f4ee;--secondary:#8fa79b;--muted:#62776b;
+    --phosphor:#4dff9e;--amber:#ffb454;--line:rgba(77,255,158,.16);--mono:Plex,monospace;--sans:Space,sans-serif}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{width:1280px;height:720px;overflow:hidden;background:var(--bg)}
+  body{font-family:var(--sans);color:var(--text)}
+  #stage{position:absolute;inset:0;background:var(--bg)}
+  .scene{position:absolute;inset:0;opacity:0;background:var(--bg)}
+  #furn{position:absolute;inset:0;pointer-events:none;z-index:50;font-family:var(--mono);font-size:11px;
+    letter-spacing:.2em;text-transform:uppercase;color:var(--secondary)}
+  #brand{position:absolute;left:64px;top:38px}#sceneNo{position:absolute;right:64px;top:38px}
+  #rule{position:absolute;left:64px;right:64px;top:68px;height:1px;background:var(--line)}
+  #prog{position:absolute;left:0;bottom:0;height:2px;background:var(--phosphor);width:0;z-index:60}
+  .mono{font-family:var(--mono)}.phos{color:var(--phosphor)}.amber{color:var(--amber)}
+  .kicker{font-family:var(--mono);font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--phosphor)}
+  .headline{font-size:54px;line-height:1.04;letter-spacing:-.025em;font-weight:700}
+  .sub{font-size:22px;line-height:1.45;color:var(--secondary)}
+  .small{font-family:var(--mono);font-size:13px;line-height:1.6;color:var(--secondary)}
+  .chip{display:inline-block;font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+    border:1px solid var(--line);border-radius:2px;padding:7px 10px;color:var(--secondary);margin:0 8px 8px 0}
+  .chip.risk{border-color:var(--amber);color:var(--amber)}.chip.live{border-color:var(--phosphor);color:var(--phosphor)}
+  .panel{background:var(--panel);border:1px solid var(--line);border-radius:6px}
+  .g2{display:block;width:100%;height:auto;background:#000;border:1px solid rgba(77,255,158,.35);border-radius:4px;
+    filter:brightness(1.18) contrast(1.06);box-shadow:0 20px 70px rgba(0,0,0,.5)}
+  .center{position:absolute;left:50%;translate:-50% 0}
+  .cap{position:absolute;left:64px;bottom:42px;max-width:980px;font-family:var(--mono);font-size:16px;
+    line-height:1.55;color:var(--text);background:#101611;border-left:2px solid var(--phosphor);padding:13px 18px}
+  .grid2{position:absolute;left:64px;right:64px;top:132px;display:grid;grid-template-columns:1fr 1fr;gap:64px}
+  .arrow{display:flex;align-items:center;justify-content:center;color:var(--phosphor);font-family:var(--mono);font-size:28px}
+  .code{font-family:var(--mono);font-size:15px;line-height:1.75;color:var(--secondary);white-space:pre-wrap}
+  .code b{color:var(--phosphor);font-weight:400}.code .risk{color:var(--amber)}
+  .stat{font-family:var(--mono);font-size:52px;line-height:1.05;color:var(--text);letter-spacing:-.04em}
+  .statlabel{font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--secondary);margin-top:10px}
+  .row{display:flex;justify-content:space-between;gap:22px;padding:13px 0;border-bottom:1px solid var(--line);
+    font-family:var(--mono);font-size:14px}.row .k{color:var(--secondary);font-size:11px;letter-spacing:.16em}.row .v{text-align:right}
+  .intent{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+</style>
+</head>
+<body>
+<div id="stage"></div>
+<div id="furn"><div id="brand">SIGIL // TESTNET</div><div id="sceneNo">01 / 09</div><div id="rule"></div></div>
+<div id="prog"></div>
+<script>
+const A='../assets/captures/';
+const SCENES=[
+ {id:'opening',start:0,end:6.837},
+ {id:'product',start:6.837,end:15.242},
+ {id:'pipeline',start:15.242,end:27.487},
+ {id:'danger',start:27.487,end:41.219},
+ {id:'telegram',start:41.219,end:53.786},
+ {id:'evidence',start:53.786,end:70.789},
+ {id:'voice',start:70.789,end:85.031},
+ {id:'ledger',start:85.031,end:97.854},
+ {id:'end',start:97.854,end:105.068},
+];
+const stage=document.getElementById('stage');
+const nodes={};
+function scene(id,html){const d=document.createElement('div');d.className='scene';d.id='s-'+id;d.innerHTML=html;stage.appendChild(d);nodes[id]=d;return d}
+function anim(lt,delay=0,dur=.32){const x=Math.max(0,Math.min(1,(lt-delay)/dur));const e=1-Math.pow(1-x,3);return {opacity:e,transform:`translateY(${(1-e)*18}px)`}}
+function applyAnim(root,lt){root.querySelectorAll('[data-delay]').forEach(el=>{const d=parseFloat(el.dataset.delay);const a=anim(lt,d);el.style.opacity=a.opacity;el.style.transform=a.transform})}
+function show(id,visible){nodes[id].style.opacity=visible?1:0}
+function pic(src,cls=''){return `<img class="g2 ${cls}" src="${A+src}">`}
+
+scene('opening',`
+ <div class="grid2">
+  <div>
+   <div class="kicker" data-delay="0">the request</div>
+   <div class="code" style="margin-top:28px" data-delay=".15">0x095ea7b3<br>000000000000000000000000<br>1f4b1234567890abcdef<br>1234567890abcdefc2e8<br>ffffffffffffffffffffffff<br>ffffffffffffffffffffffff</div>
+   <div class="small" style="margin-top:22px" data-delay=".4">a method selector, an address and a maximum integer</div>
+  </div>
+  <div style="padding-top:40px">
+   <div class="kicker" data-delay="1.1">the consequence</div>
+   <div class="headline" style="margin-top:24px;font-size:46px" data-delay="1.5">Let <span class="phos">0x1f4b…c2e8</span><br>move any amount<br>of your USDT</div>
+   <div style="margin-top:28px" data-delay="2.1"><span class="chip risk">unlimited allowance</span></div>
+  </div>
+ </div>
+ <div class="cap" data-delay="2.7">the wallet shows fields. Sigil shows what those fields allow.</div>`);
+
+scene('product',`
+ <div class="center" style="top:92px;text-align:center">
+  <div class="kicker" data-delay="0">EVEN G2 SMART GLASSES</div>
+  <div class="headline" style="margin-top:12px;font-size:42px" data-delay=".15">read before you sign</div>
+ </div>
+ <div class="center" style="top:190px;width:864px" data-delay=".4">${pic('g2-verdict.png','')}</div>
+ <div class="center" style="top:660px;text-align:center" data-delay=".8">
+  <span class="chip">HYPERLIQUID</span><span class="chip">EVM</span><span class="chip">TON</span><span class="chip">TELEGRAM</span>
+ </div>`);
+
+scene('pipeline',`
+ <div style="position:absolute;left:64px;right:64px;top:118px">
+  <div class="kicker" data-delay="0">deterministic by design</div>
+  <div style="display:grid;grid-template-columns:1fr 52px 1fr 52px 1fr;gap:18px;margin-top:36px;align-items:stretch">
+   <div class="panel" style="padding:24px" data-delay=".2"><div class="statlabel">01 // DECODE</div><div class="code" style="margin-top:18px">kind: <b>evm-approve</b><br>spender: <b>0x1f4b…c2e8</b><br>amount: <b>maxUint256</b></div></div>
+   <div class="arrow" data-delay=".45">→</div>
+   <div class="panel" style="padding:24px" data-delay=".6"><div class="statlabel">02 // SIMULATE + SCORE</div><div class="code" style="margin-top:18px">eth_call<br>balance diff when supported<br><span class="risk">flag: unlimited allowance</span></div></div>
+   <div class="arrow" data-delay=".85">→</div>
+   <div class="panel" style="padding:24px" data-delay="1"><div class="statlabel">03 // EXPLAIN</div><div class="code" style="margin-top:18px">fixed template<br>no model in verdict path<br><b>same input, same sentence</b></div></div>
+  </div>
+  <div class="headline" style="margin-top:62px;font-size:56px" data-delay="2.4">same request.<br><span class="phos">same words.</span></div>
+  <div class="sub" style="margin-top:20px" data-delay="2.8">the model transcribes voice. it does not decide what a transaction means.</div>
+ </div>`);
+
+scene('danger',`
+ <div class="center" style="top:86px;text-align:center"><div class="kicker" data-delay="0">UNLIMITED APPROVAL // LIVE VERDICT LOOP</div></div>
+ <div class="center" id="dangerFrame" style="top:132px;width:960px">${pic('g2-verdict.png')}</div>
+ <div class="center" id="dangerLabel" style="top:664px;text-align:center"><span class="chip risk">DANGER</span><span class="chip">RING HOLD TO DENY</span></div>`);
+
+scene('telegram',`
+ <div style="position:absolute;left:48px;right:48px;top:124px;display:grid;grid-template-columns:330px 1fr 330px;gap:26px;align-items:center">
+  <div class="panel" style="padding:20px" data-delay="0">
+   <div class="statlabel">01 // REQUEST IN</div>
+   <div style="margin-top:20px" class="code">TELEGRAM BOT<br><br><b>APPROVE USDC</b><br>0x1f4b…c2e8</div>
+   <div class="small" style="margin-top:18px">forwarded by the user</div>
+  </div>
+  <div style="position:relative" data-delay=".5">
+   <div style="width:520px;margin:auto">${pic('g2-denied.png')}</div>
+   <div style="text-align:center;margin-top:14px"><span class="chip risk">DENIED ON GLASSES</span></div>
+  </div>
+  <div class="panel" style="padding:20px" data-delay="1">
+   <div class="statlabel">03 // VERDICT BACK</div>
+   <div style="margin-top:20px" class="code"><span class="risk">✕ DENIED</span><br>Let 0x1f4b…c2e8 move any amount of your USDT</div>
+   <div style="margin-top:18px"><span class="chip">OPEN ON GLASSES</span><span class="chip">FULL FACTS</span></div>
+   <div class="small" style="margin-top:18px">buttons reflect the decision. they cannot approve.</div>
+  </div>
+ </div>
+ <div class="cap" data-delay="1.5">one request surface, one verdict record. Telegram mirrors the result, it does not become a second approval surface.</div>`);
+
+scene('evidence',`
+ <div class="center" style="top:90px;text-align:center"><div class="kicker" data-delay="0">LIVE TESTNET EVIDENCE</div></div>
+ <div class="center" id="evidenceFrame" style="top:142px;width:1050px"></div>`);
+
+scene('voice',`
+ <div class="center" style="top:92px;text-align:center"><div class="kicker" data-delay="0">VOICE + LINK SAFETY</div></div>
+ <div class="center" id="voiceFrame" style="top:142px;width:864px">${pic('g2-voice.png')}</div>
+ <div class="center intent" id="intentList" style="top:606px;width:1000px" data-delay=".5">
+  <span class="chip">APPROVE</span><span class="chip">DENY</span><span class="chip">DETAILS</span><span class="chip">EXPLAIN</span><span class="chip">NEXT</span>
+ </div>`);
+
+scene('ledger',`
+ <div class="center" style="top:88px;text-align:center"><div class="kicker" data-delay="0">COMPANION // AUDIT TRAIL</div></div>
+ <div class="center" id="ledgerFrame" style="top:116px;width:1040px">${pic('companion-ledger-crop.png')}</div>
+ <div class="center" style="top:664px;text-align:center" data-delay=".4"><span class="chip live">SIGIL NEVER AUTO-APPROVES</span></div>`);
+
+scene('end',`
+ <div style="position:absolute;left:96px;top:168px">
+  <div data-delay="0"><span class="chip">TESTNET ONLY</span><span class="chip">NO CUSTODY</span><span class="chip">NO AUTO-APPROVAL</span></div>
+  <div class="headline" style="font-size:142px;letter-spacing:-.055em;color:var(--phosphor);margin-top:52px" data-delay=".4">SIGIL</div>
+  <div style="font-size:42px;font-weight:700;margin-top:20px" data-delay=".8">read before you sign.</div>
+  <div class="mono" style="font-size:19px;margin-top:52px" data-delay="1.1">github.com/dr4ken-soul/Sigil</div>
+  <div class="small" style="margin-top:22px;max-width:700px" data-delay="1.4">deterministic risk engine. no mainnet. no financial advice.</div>
+ </div>`);
+
+const dangerFrame=document.getElementById('dangerFrame');
+const dangerLabel=document.getElementById('dangerLabel');
+const evidenceFrame=document.getElementById('evidenceFrame');
+const voiceFrame=document.getElementById('voiceFrame');
+const intentList=document.getElementById('intentList');
+const ledgerFrame=document.getElementById('ledgerFrame');
+let lastPhase='';
+function setDanger(lt){
+  let phase=lt<2?'decoding':lt<5?'verdict':lt<7?'detail':lt<9?'verdict':'denied';
+  if(phase===lastPhase)return;lastPhase=phase;
+  dangerFrame.innerHTML=pic('g2-'+phase+'.png');
+  dangerFrame.style.opacity=1;
+  dangerLabel.innerHTML=phase==='denied'?'<span class="chip risk">✕ DENIED · VIA RING</span>':phase==='detail'?'<span class="chip risk">FLAG: UNLIMITED ALLOWANCE</span>':'<span class="chip risk">DANGER</span><span class="chip">RING HOLD TO DENY</span>';
+}
+function evidenceCard(kicker,title,rows,note,chips){
+ return `<div class="panel" style="padding:34px">
+  <div class="statlabel">${kicker}</div>
+  <div class="headline" style="font-size:44px;margin-top:16px">${title}</div>
+  <div style="margin-top:26px">${rows.map(r=>`<div class="row"><span class="k">${r[0]}</span><span class="v">${r[1]}</span></div>`).join('')}</div>
+  <div class="small" style="margin-top:22px">${note}</div>
+  <div style="margin-top:18px">${chips}</div>
+ </div>`;
+}
+function setEvidence(lt){
+ const phase=lt<5.5?'evm':lt<11?'ton':'hl';
+ const local=phase==='evm'?lt:phase==='ton'?lt-5.5:lt-11;
+ const a=anim(local,0,.28);evidenceFrame.style.opacity=a.opacity;evidenceFrame.style.transform=a.transform;
+ if(phase===lastPhase)return;lastPhase=phase;
+ if(phase==='evm') evidenceFrame.innerHTML=evidenceCard('EVM // SEPOLIA','decode and simulate before approval',[
+  ['KIND','evm-approve'],['CALLDATA','68 bytes'],['RISK','DANGER'],['FLAG','unlimited allowance']
+ ],'the backend runs eth_call and adds a balance-diff trace where the RPC supports it. unsupported traces are reported, never invented.','<span class="chip live">LIVE REQUEST</span><span class="chip risk">DANGER</span>');
+ if(phase==='ton') evidenceFrame.innerHTML=evidenceCard('TON // TESTNET','state and settlement previews',[
+  ['STATE','available on testnet'],['SETTLEMENT','preview complete'],['PREVIEW FEE','66,896 nanotons'],['MODE','read-only']
+ ],'the TON endpoints returned live testnet state and a fee estimate. no funds moved.','<span class="chip live">STATE OK</span><span class="chip live">FEE PREVIEW OK</span>');
+ if(phase==='hl') evidenceFrame.innerHTML=evidenceCard('HYPERLIQUID // TESTNET','reads live. orders not claimed.',[
+  ['HOST','api.hyperliquid-testnet.xyz'],['UNIVERSE','213 markets'],['FIRST COIN','SOL'],['ORDER PLACED','no']
+ ],'order placement is blocked by an upstream testnet deposit bug, so this demo does not show an order receipt.','<span class="chip live">READ-ONLY LIVE</span><span class="chip risk">UPSTREAM DEPOSIT BUG</span>');
+}
+function setVoice(lt){
+ const phase=lt<6?'voice':'offline';
+ if(phase===lastPhase)return;lastPhase=phase;
+ voiceFrame.innerHTML=pic('g2-'+phase+'.png');
+ intentList.style.display=phase==='voice'?'flex':'none';
+}
+function setLedger(lt){
+ const a=anim(lt,0,1.1);ledgerFrame.style.transform=`scale(${1.035-a.opacity*.035})`;
+ const phase=lt<7?'ledger':'settings';
+ if(phase===lastPhase)return;lastPhase=phase;
+ ledgerFrame.innerHTML=pic('companion-'+phase+'-crop.png');
+ ledgerFrame.style.width=phase==='settings'?'900px':'1040px';
+}
+
+function render(t){
+ const index=SCENES.findIndex(s=>t>=s.start&&t<s.end);
+ document.getElementById('sceneNo').textContent=String(Math.max(0,index+1)).padStart(2,'0')+' / 09';
+ document.getElementById('prog').style.width=(t/105.068*100)+'%';
+ for(const s of SCENES){
+  const active=t>=s.start&&t<s.end;
+  show(s.id,active);
+  if(active)applyAnim(nodes[s.id],t-s.start);
+ }
+ if(index===3){const lt=t-SCENES[3].start;setDanger(lt);const a=anim(lt,9,.26);dangerFrame.style.transform=lt>=9?`scale(${1.055-a.opacity*.055}) rotate(${-2+a.opacity*2}deg)`:'none';}
+ if(index===5)setEvidence(t-SCENES[5].start);
+ if(index===6)setVoice(t-SCENES[6].start);
+ if(index===7)setLedger(t-SCENES[7].start);
+}
+window.render=render;
+window.TOTAL=105.068;
+render(0);
+</script>
+</body>
+</html>

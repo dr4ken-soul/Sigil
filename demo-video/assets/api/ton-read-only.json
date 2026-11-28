@@ -1,0 +1,11 @@
+{
+  "mode": "read-only",
+  "source": "ton-testnet",
+  "configured": true,
+  "address": "0:0000000000000000000000000000000000000000000000000000000000000000",
+  "ok": true,
+  "note": "TON testnet state read",
+  "facts": [
+    "STATE available on testnet"
+  ]
+}

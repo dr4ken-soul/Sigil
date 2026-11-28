@@ -1,0 +1,9 @@
+{
+  "mode": "read-only",
+  "source": "ton-testnet",
+  "ok": true,
+  "note": "TON testnet settlement preview",
+  "facts": [
+    "PREVIEW FEE 66896 nanotons"
+  ]
+}

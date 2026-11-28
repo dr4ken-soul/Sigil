@@ -1,0 +1,33 @@
+{
+  "id": "dcf0b07e-dfbf-4c28-be15-20a5d998d31b",
+  "source": "ton",
+  "network": "ton-testnet",
+  "plainLine": "Send 12 TON to UQAAAA…k3Fq with comment 'Sigil settlement preview'",
+  "facts": [
+    {
+      "label": "VALUE",
+      "value": "12 TON"
+    },
+    {
+      "label": "TO",
+      "value": "UQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAk3Fq"
+    },
+    {
+      "label": "COMMENT",
+      "value": "Sigil settlement preview",
+      "flagged": false
+    }
+  ],
+  "risk": {
+    "level": "safe",
+    "flags": []
+  },
+  "raw": {
+    "kind": "ton-transfer",
+    "digest": "0xd8a3630d2da482436b5f737385a0b738a2c4787450581b1da7eb5618673d25cf",
+    "byteLength": 132
+  },
+  "status": "pending",
+  "createdAt": 1795887041951,
+  "autoDenyAt": 1795887071951
+}

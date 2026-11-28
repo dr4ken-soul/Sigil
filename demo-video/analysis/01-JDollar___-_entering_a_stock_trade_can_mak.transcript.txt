@@ -1,0 +1,31 @@
+[   0.18 ->    5.02] You want to buy $20,000 of Nvidia on Big Ed and hold it for a week.
+[   5.02 ->    6.26] You check the price.
+[   6.26 ->    8.60] Did you check the calendar?
+[   8.60 ->   13.34] Inside that week there can be an earnings report, a Fed decision, or a weekend when Wall Street
+[  13.34 ->   14.34] is shut.
+[  14.34 ->   18.14] A Stock Zone earnings day moves about 4.7 times a normal day.
+[  18.14 ->   22.48] A trade size for normal days is not size for that.
+[  22.48 ->   23.48] This is Shunt.
+[  23.48 ->   27.26] It shows you what could break your trade before you place it.
+[  27.26 ->   31.16] Say you're trade the way you would say it.
+[  31.16 ->   33.42] That reads it back as a plain question.
+[  33.42 ->   36.56] Check everything scheduled while you hold, and answers.
+[  36.56 ->   41.00] This one does not fit, and it tells you the largest size that would.
+[  41.00 ->   45.72] The chart shows a bad but ordinary stretch for this exact stock, and the day it crosses
+[  45.72 ->   47.76] your limit.
+[  47.76 ->   51.28] Ask about any stock.
+[  51.28 ->   56.28] A new one starts a fresh check, priced against Big It's live order book at your size, with
+[  56.28 ->   62.76] fees and slippage counted inside your limit.
+[  62.76 ->   66.64] If you leave something out, it asks instead of guessing.
+[  66.64 ->   73.71] Pick the answers, and check.
+[  73.71 ->   78.79] The full check lists every event with its own measured move, the live costs, and an agent
+[  78.79 ->   82.15] hub order ticket, size to fit.
+[  82.15 ->   85.19] Under the hood, Claude only reads your words.
+[  85.19 ->   90.35] Every number is computed by code, from years of history on more than 2,000 stocks, and
+[  90.35 ->   92.95] Big It's live books.
+[  92.95 ->   98.59] When it is checked, ranges built only from earlier data, catch about 4 and 5 later moves,
+[  98.59 ->   99.99] which is the target.
+[  99.99 ->  103.59] Weekends fall short, and the page says so.
+[ 103.59 ->  104.59] Shunt measures.
+[ 104.59 ->  106.71] It does not predict, and you decide.
+[ 106.71 ->  108.51] Try it at shunt8.versal.app.

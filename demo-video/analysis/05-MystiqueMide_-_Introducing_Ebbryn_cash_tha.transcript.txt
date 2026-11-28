@@ -1,0 +1,30 @@
+[   4.34 ->    9.34] This is Ebron, a cash officer for businesses that hold USDC.
+[   9.34 ->   13.34] Companies that pay contractors and AI agents in USDC
+[  13.34 ->   17.34] keep weeks of payroll sitting idle and it earns nothing.
+[  17.34 ->   21.34] Park it in a vault and you'd better get it back before payday.
+[  21.34 ->   23.34] Models make mistakes.
+[  23.34 ->   26.34] In testing, serve counted our payroll twice.
+[  26.34 ->   29.34] Ebron caught it and nothing moved.
+[  29.34 ->   41.25] I enter my balance, my payouts, and my cash rules in plain English.
+[  41.25 ->   44.25] Payroll on the first and 15th.
+[  44.25 ->   46.25] Agent top ups every day.
+[  46.25 ->   51.25] Then two hard limits that code enforces whatever the rules say.
+[  51.25 ->   53.25] Then I ask for a plan.
+[  53.25 ->   65.03] Serve reasoning from open-serve drafts it using chronos and multi-path
+[  65.03 ->   68.03] with a shadow agent reviewing the draft.
+[  68.03 ->   71.03] Every reason quotes the rule it followed.
+[  71.03 ->   74.03] Then Ebron's own code runs eight checks.
+[  74.03 ->   76.03] Eight of eight passed.
+[  76.03 ->   80.03] The withdrawal is time to land a day before payroll.
+[  80.03 ->   92.82] Here's why the checks exist.
+[  92.82 ->   94.82] This is a real plan served gave us.
+[  94.82 ->   98.82] It kept payroll ready and also scheduled a withdrawal for it.
+[  98.82 ->  102.82] Funded twice, rejected, and nothing can be signed.
+[ 102.82 ->  116.62] IXS builds the real transactions for its live main net vault.
+[ 116.62 ->  120.62] Ebron checks the contract and that the approval is exactly the deposit.
+[ 120.62 ->  123.62] And each withdrawal gets a calendar reminder.
+[ 123.62 ->  128.62] On this public demo, signing is locked, so no one's real money moves by accident.
+[ 128.62 ->  132.62] In your own setup, you sign it from your wallet.
+[ 132.62 ->  145.18] Ebron keeps 15% of the yield and nothing when there's no yield.
+[ 145.18 ->  151.18] Serve plans. Code checks. IXS builds. You sign.
+[ 151.18 ->  154.18] Ebron, cash that comes back on time.

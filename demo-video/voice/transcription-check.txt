@@ -1,0 +1,24 @@
+[  0.00 ->   4.88] A wallet can show you a hash and still hide the consequence, so Jill makes the consequence
+[  4.88 ->   6.92] readable before you sign.
+[  6.92 ->   9.68] It runs on even G2 smart glasses.
+[  9.68 ->  13.88] One request appears as one playing English sentence, with a rest verdict you can read
+[ 13.88 ->  15.28] at a glance.
+[ 15.28 ->  20.68] The back end decodes the call, simulates its effect and scores explicit facts, fixed templates
+[ 20.68 ->  26.28] build the sentence, so the same request always produces the same words, no model writes
+[ 26.28 ->  27.60] the verdict.
+[ 27.60 ->  32.56] An unlimited approval is the classic example, so Jill names the spender.
+[ 32.56 ->  37.92] Flags the unlimited allowance and marks it dangerous, a ring hold denies it, and the stamp
+[ 37.92 ->  41.28] records the decision, the root and the time.
+[ 41.28 ->  47.20] The same loop works from telegram, forward a request to the bot, aside on the glasses,
+[ 47.20 ->  52.00] and the verdict returns to the originating chat, the buttons reflect the decision.
+[ 52.00 ->  53.68] They do not approve anything.
+[ 53.68 ->  60.24] EVM requests useF call and, where the RPC supports it, a balanced iftrace, ton transfers
+[ 60.24 ->  66.16] include test it state and fee previews, iPolic would read saliva to, or a placement is blocked
+[ 66.16 ->  70.84] by an upstream testant deposit bug, so this demo does not claim it.
+[ 70.84 ->  75.80] You can say approve, deny details, explain or next.
+[ 75.80 ->  79.88] Speech is transcribed, then matched against a fixed intent list.
+[ 79.88 ->  85.28] If the link drops, Jill blocks the verdict instead of pretending it recorded one.
+[ 85.28 ->  90.00] Every decision lands in the companion ledger with its facts and root, settings control
+[ 90.00 ->  94.00] the timeout, thresholds and trusted recipients.
+[ 94.00 ->  98.00] One rule stays fixed, Jill never auto approves.
+[ 98.00 -> 105.00] Test it only, no custody, no financial advice and no main it, sit Jill, read before you sign.

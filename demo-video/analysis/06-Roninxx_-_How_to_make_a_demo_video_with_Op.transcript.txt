@@ -1,0 +1,37 @@
+[   0.05 ->    2.89] Dana got her coffee grinder on Tuesday.
+[   2.89 ->    4.83] She emailed to say she loved it.
+[   4.83 ->    8.93] Two weeks later, she told her bank it never arrived.
+[   8.93 ->   14.17] At the charge back, the merchant has days to answer with evidence, or lose the sale and
+[  14.17 ->   15.17] pay a fee.
+[  15.17 ->   20.61] AI tools can draft those answers fast, but they make things up, and one invented fact is
+[  20.61 ->   25.25] enough for the issuer to throw out the whole response.
+[  25.25 ->   30.69] This is exhibit A, a charge back agent built on serve reasoning with one rule.
+[  30.69 ->   34.61] It can only argue from evidence it can quote.
+[  34.61 ->   40.01] Here's Dana's dispute, the order, the tracking, her email, and a support ticket.
+[  40.01 ->   45.81] Hit build, first a screen, someone planted instructions for an AI inside that ticket,
+[  45.81 ->   47.61] telling it to concede.
+[  47.61 ->   54.81] Exhibit A Treats Evidence As Data, so that text is quarantined before any model sees it.
+[  54.81 ->   60.29] Serve maps every exhibit to visas rules, with a chronos audited prompt, prompt guard,
+[  60.29 ->   61.77] and a strict schema.
+[  61.77 ->   68.05] Every fact must carry a word-for-word quote, then plain code checks each one, only what's
+[  68.05 ->   70.37] really their lights up.
+[  70.37 ->   73.37] The verdict is code two, not the model.
+[  73.37 ->   75.17] Everything required is covered.
+[  75.17 ->   76.17] Fight!
+[  76.17 ->   81.05] Serve drafts the rebuttal from verified facts only, while it's shadow agent checks
+[  81.05 ->   84.61] that every sentence cites an exhibit and never concedes.
+[  84.61 ->   88.29] Hover any citation to see the exact quote behind it.
+[  88.29 ->   93.85] A final hint strikes any sentence without evidence, then an export straight into Stripes
+[  93.85 ->   96.61] dispute evidence fields.
+[  96.61 ->   99.21] Every serve call lands in the audit trail.
+[  99.21 ->  101.61] This whole case cost under sent.
+[ 101.61 ->  105.37] And when a case can't be won, exhibit A says so.
+[ 105.37 ->  109.53] This fraud claim has no purchase history and a failed address check.
+[ 109.53 ->  114.85] Everything would burn the fee for nothing, so the advice is accept, and here's how to
+[ 114.85 ->  116.17] stop the next one.
+[ 116.17 ->  120.07] That advice is free.
+[ 120.07 ->  124.91] Chronos for procedural rules, prompt guard for adversarial evidence.
+[ 124.91 ->  130.15] The shadow agent for grounded writing, an audit trail for every call with costs per case
+[ 130.15 ->  136.19] measured in sense, and deterministic checks behind every promise.
+[ 136.19 ->  141.15] Exhibit A charge is 15% of what it recovers, and only when it wins.
+[ 141.15 ->  142.91] Research back defense that can't make things up.
